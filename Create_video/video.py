@@ -3,9 +3,9 @@ import json
 import time
 import urllib.request
 
-# 1. ВПИШИТЕ СЮДА ВАШИ ДАННЫЕ ОДИН РАЗ:
+# 1. Мои ДАННЫЕ:
 API_URL = "https://routerai.ru/api/v1/videos"
-API_KEY = "sk-K21_KlAvpQ5otw6C2bmnkh-SL2nEAUS-"
+API_KEY = ""
 
 headers = {
     "Authorization": f"Bearer {API_KEY}",
