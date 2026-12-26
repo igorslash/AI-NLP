@@ -3,9 +3,9 @@ import json
 import time
 import urllib.request
 
-# 1. ВПИШИТЕ СЮДА ВАШИ ДАННЫЕ ОДИН РАЗ:
-API_URL = "https://ВАШ_ДОМЕН/api/v1/videos"
-API_KEY = "ВАШ_КЛЮЧ"
+# 1. Мои ДАННЫЕ:
+API_URL = "https://ДОМЕН/api/v1/videos"
+API_KEY = "КЛЮЧ"
 
 headers = {
     "Authorization": f"Bearer {API_KEY}",
