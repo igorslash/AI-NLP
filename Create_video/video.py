@@ -4,7 +4,7 @@ import time
 import urllib.request
 
 # 1. Мои ДАННЫЕ:
-API_URL = "https://routerai.ru/api/v1/videos"
+API_URL = ""
 API_KEY = ""
 
 headers = {
